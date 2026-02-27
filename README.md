@@ -1,4 +1,4 @@
-## Hi there, I'm Jay Kotadiya! 👋
+## Hi there, I'm Jignesh Kotadiya! 👋
 ### Welcome to my GitHub profile!
 
 I am a seasoned software developer and DevOps engineer with over 5 years of experience in Python, JavaScript programming, and cloud technologies. My mission is to deliver high-quality, maintainable, efficient, and secure solutions.
