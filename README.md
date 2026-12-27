@@ -90,32 +90,17 @@ I believe in continuous improvement and strive to grow with every project. Feel 
 
 Looking forward to collaborating!
 
-## 🧰 Languages and Tools:
-<p align="center">
-<img src="https://www.python.org/static/community_logos/python-logo-master-v3-TM.png" alt="Python" height="70" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" height="60" style="vertical-align:top; margin:4px">
-<img src="https://static.djangoproject.com/img/logos/django-logo-negative.png" alt="Django" height="70" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" alt="Flask" height="60" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="Javascript" height="70" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React.js" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" alt="Node.js" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" alt="Vue.js" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS" height="70" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Cloud_logo.svg" alt="GCP" height="70" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg" alt="Azure" height="70" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" height="60" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" height="60" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" height="60" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/en/d/dd/MySQL_logo.svg" alt="MySQL" height="60" style="vertical-align:top; margin:4px">
-<img src="https://www.postgresql.org/media/img/about/press/elephant.png" alt="PostgreSQL" height="60" style="vertical-align:top; margin:4px">
-<img src="https://www.sqlite.org/images/sqlite370_banner.gif" alt="SQLite" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="CSS" height="60" style="vertical-align:top; margin:4px">
-<img src="https://pandas.pydata.org/docs/_static/pandas.svg" alt="Pandas" height="60" style="vertical-align:top; margin:4px">
-<img src="https://numpy.org/images/logo.svg" alt="Numpy" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Selenium_Logo.png" alt="Selenium" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Visual_Studio_Code_1.18_icon.svg" alt="VS Code" height="60" style="vertical-align:top; margin:4px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash/Shell Scripting" height="60" style="vertical-align:top; margin:4px">
-</p>
+## 🧰 Languages and Tools
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,rust,js,bash,html,css" alt="Python, Rust, JavaScript, Bash, HTML, CSS" /> |
+| **Backend & web** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,react,vue" alt="Django, FastAPI, Flask, Node.js, React, Vue" /> |
+| **AI / LLM** | <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangFlow-7B3FE4?style=for-the-badge" alt="LangFlow" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> |
+| **Vector databases** | <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone" /> <img src="https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge" alt="Chroma" /> <img src="https://img.shields.io/badge/Weaviate-00C29A?style=for-the-badge" alt="Weaviate" /> |
+| **Cloud & serverless** | <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare" alt="AWS, Google Cloud, Azure, Cloudflare" /> |
+| **DevOps & infrastructure** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,jenkins,nginx,linux" alt="Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Nginx, Linux" /> |
+| **Databases & search** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,elasticsearch" alt="PostgreSQL, MySQL, SQLite, Redis, MongoDB, Elasticsearch" /> <img src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana" /> |
+| **Data & automation** | <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" /> |
+| **Tools & delivery** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp" /> <img src="https://img.shields.io/badge/Trello-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" /> |
+
