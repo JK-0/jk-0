@@ -32,6 +32,7 @@ I'm an AI/LLM, software and DevOps engineer with **7+ years** of experience acro
 | **HiVal Advisors** | Website for a financial advisory firm, with PDF research Insights | Django, Google Cloud Run, Cloud Storage, Neon | [hivaladvisors.com](https://hivaladvisors.com/) · [code](https://github.com/JK-0/hivaladvisors.com) |
 | **AWS EKS Infra** | Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging and EKS production | Terraform, Kubernetes, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-eks-terraform-cicd) |
 | **AWS Hybrid SaaS Blueprint** | Terraform for a small SaaS on AWS: a stateful API on EC2 and RDS, serverless sites on Lambda, keyless GitHub deploys | Terraform, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-hybrid-saas-blueprint) |
+| **Azure Serverless SaaS Blueprint** | Terraform for a small SaaS on Azure Container Apps: scale to zero, keyless GitHub deploys, and a guard that stops apps before the free allowance runs out | Terraform, Azure, GitHub Actions, Python | [code](https://github.com/JK-0/azure-serverless-saas-blueprint) |
 
 More about me, my resume and skills: **[jk-0.github.io](https://jk-0.github.io/)**
 
@@ -42,6 +43,7 @@ More about me, my resume and skills: **[jk-0.github.io](https://jk-0.github.io/)
 - 🌐 **[hivaladvisors.com](https://github.com/JK-0/hivaladvisors.com)**: a serverless Django business website on Cloud Run, Cloud Storage and Neon
 - ☸️ **[AWS EKS Infra](https://github.com/JK-0/aws-eks-terraform-cicd)**: Terraform and manually gated GitHub Actions pipelines for EC2 staging and EKS production
 - 🏗️ **[AWS Hybrid SaaS Blueprint](https://github.com/JK-0/aws-hybrid-saas-blueprint)**: Terraform for staging and production on AWS, generalised from an architecture that runs in production
+- ⚡ **[Azure Serverless SaaS Blueprint](https://github.com/JK-0/azure-serverless-saas-blueprint)**: Terraform for running a small SaaS on Azure Container Apps within the monthly free allowance
 
 Every repo documents its cloud architecture and cost. If my open-source work helps you, consider **[sponsoring it](https://github.com/sponsors/JK-0)** ❤️
 
