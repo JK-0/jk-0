@@ -30,6 +30,7 @@ I'm an AI/LLM, software and DevOps engineer with **7+ years** of experience acro
 | **InvoLab** | Open-source invoicing SaaS: PDF invoices, Stripe/PayPal payments, REST API, MCP server, AI assistant | Django, WeasyPrint, Google Cloud Run, Neon | [involab.io](https://involab.io/) · [code](https://github.com/JK-0/involab) |
 | **LivePad** | Open-source real-time shared notepad, synced across every device | Rust, WebAssembly, Cloudflare Workers, Durable Objects | [livepad.dev](https://livepad.dev/) · [code](https://github.com/JK-0/livepad) |
 | **HiVal Advisors** | Website for a financial advisory firm, with PDF research Insights | Django, Google Cloud Run, Cloud Storage, Neon | [hivaladvisors.com](https://hivaladvisors.com/) · [code](https://github.com/JK-0/hivaladvisors.com) |
+| **AWS EKS Infra** | Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging and EKS production | Terraform, Kubernetes, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-eks-terraform-cicd) |
 | **AWS Hybrid SaaS Blueprint** | Terraform for a small SaaS on AWS: a stateful API on EC2 and RDS, serverless sites on Lambda, keyless GitHub deploys | Terraform, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-hybrid-saas-blueprint) |
 
 More about me, my resume and skills: **[jk-0.github.io](https://jk-0.github.io/)**
@@ -39,6 +40,7 @@ More about me, my resume and skills: **[jk-0.github.io](https://jk-0.github.io/)
 - 📝 **[LivePad](https://github.com/JK-0/livepad)**: a real-time notepad in Rust + WebAssembly on Cloudflare's edge, running for **$0 a month**
 - 🧾 **[InvoLab](https://github.com/JK-0/involab)**: open-source invoicing for freelancers and small businesses (Django, Cloud Run, MCP server)
 - 🌐 **[hivaladvisors.com](https://github.com/JK-0/hivaladvisors.com)**: a serverless Django business website on Cloud Run, Cloud Storage and Neon
+- ☸️ **[AWS EKS Infra](https://github.com/JK-0/aws-eks-terraform-cicd)**: Terraform and manually gated GitHub Actions pipelines for EC2 staging and EKS production
 - 🏗️ **[AWS Hybrid SaaS Blueprint](https://github.com/JK-0/aws-hybrid-saas-blueprint)**: Terraform for staging and production on AWS, generalised from an architecture that runs in production
 
 Every repo documents its cloud architecture and cost. If my open-source work helps you, consider **[sponsoring it](https://github.com/sponsors/JK-0)** ❤️
