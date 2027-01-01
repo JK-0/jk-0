@@ -29,7 +29,7 @@ I'm an AI/LLM, software and DevOps engineer with **7+ years** of experience acro
 | **Nexara** | AI-powered freelance marketplace with AI matching and escrow | Django REST, Google Cloud Run | [nexara.work](https://nexara.work/) |
 | **InvoLab** | Open-source invoicing SaaS: PDF invoices, Stripe/PayPal payments, REST API, MCP server, AI assistant | Django, WeasyPrint, Google Cloud Run, Neon | [involab.io](https://involab.io/) · [code](https://github.com/JK-0/involab) |
 | **LivePad** | Open-source real-time shared notepad, synced across every device | Rust, WebAssembly, Cloudflare Workers, Durable Objects | [livepad.dev](https://livepad.dev/) · [code](https://github.com/JK-0/livepad) |
-| **BulbStack** | Open-source Wi-Fi smart bulb, from chip to cloud: firmware, control board PCB, customer and factory apps, and AWS infrastructure. A prototype, tested in emulators so far | ESP32-C3 (C, ESP-IDF), FastAPI, PostgreSQL, MQTT, Terraform, AWS, KiCad | [code](https://github.com/JK-0/bulbstack) |
+| **BulbStack** | Open-source starter kit for launching a smart light brand: ESP32-C3 firmware, control board PCB, customer and factory apps, secure device setup and AWS cloud. A prototype, tested in emulators so far | ESP32-C3 (C, ESP-IDF), FastAPI, PostgreSQL, MQTT, Terraform, AWS, KiCad | [code](https://github.com/JK-0/bulbstack) |
 | **HiVal Advisors** | Website for a financial advisory firm, with PDF research Insights | Django, Google Cloud Run, Cloud Storage, Neon | [hivaladvisors.com](https://hivaladvisors.com/) · [code](https://github.com/JK-0/hivaladvisors.com) |
 | **AWS EKS Infra** | Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging and EKS production | Terraform, Kubernetes, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-eks-terraform-cicd) |
 | **AWS Hybrid SaaS Blueprint** | Terraform for a small SaaS on AWS: a stateful API on EC2 and RDS, serverless sites on Lambda, keyless GitHub deploys | Terraform, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-hybrid-saas-blueprint) |
@@ -41,7 +41,7 @@ More about me, my resume and skills: **[jk-0.github.io](https://jk-0.github.io/)
 ## 🌱 Open source
 - 🤖 **[Nexight](https://github.com/JK-0/nexight.run)**: chat with your databases, documents and tools (Django, LangGraph, and an MCP server covering 14 services)
 - 📝 **[LivePad](https://github.com/JK-0/livepad)**: a real-time notepad in Rust + WebAssembly on Cloudflare's edge, running for **$0 a month**
-- 💡 **[BulbStack](https://github.com/JK-0/bulbstack)**: a smart bulb from chip to cloud: ESP32-C3 firmware, a control board PCB, two FastAPI apps and Terraform for AWS (prototype)
+- 💡 **[BulbStack](https://github.com/JK-0/bulbstack)**: a starter kit for launching a smart light brand, with ESP32-C3 firmware, a control board PCB, two FastAPI apps and Terraform for AWS (prototype)
 - 🧾 **[InvoLab](https://github.com/JK-0/involab)**: open-source invoicing for freelancers and small businesses (Django, Cloud Run, MCP server)
 - 🌐 **[hivaladvisors.com](https://github.com/JK-0/hivaladvisors.com)**: a serverless Django business website on Cloud Run, Cloud Storage and Neon
 - ☸️ **[AWS EKS Infra](https://github.com/JK-0/aws-eks-terraform-cicd)**: Terraform and manually gated GitHub Actions pipelines for EC2 staging and EKS production
