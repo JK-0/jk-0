@@ -86,6 +86,13 @@ Every repo documents its cloud architecture and cost. If my open-source work hel
     - Edge / serverless: Cloudflare Workers, Durable Objects, Neon serverless Postgres
     - Also: DigitalOcean, Oracle Cloud Infrastructure
 
+#### IoT / Embedded:
+    - Firmware: C, ESP-IDF, FreeRTOS on ESP32-C3
+    - Connectivity: MQTT over TLS, Wi-Fi, Bluetooth LE setup, over-the-air updates
+    - Cloud & brokers: AWS IoT Core, Eclipse Mosquitto, X.509 device certificates
+    - Device security: secure boot, flash encryption, signed firmware
+    - Hardware design: KiCad PCB layout, Gerber files
+
 #### DevOps Tools:
     - GitHub Actions, Jenkins, AWS CodePipeline, Docker, Kubernetes, Terraform, Nginx, Linux
 
@@ -105,11 +112,12 @@ Looking forward to collaborating!
 
 | | |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,rust,js,bash,html,css" alt="Python, Rust, JavaScript, Bash, HTML, CSS" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,rust,c,js,bash,html,css" alt="Python, Rust, C, JavaScript, Bash, HTML, CSS" /> |
 | **Backend & web** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,react,vue" alt="Django, FastAPI, Flask, Node.js, React, Vue" /> |
 | **AI / LLM** | <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangFlow-7B3FE4?style=for-the-badge" alt="LangFlow" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> |
 | **Vector databases** | <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone" /> <img src="https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge" alt="Chroma" /> <img src="https://img.shields.io/badge/Weaviate-00C29A?style=for-the-badge" alt="Weaviate" /> |
 | **Cloud & serverless** | <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare" alt="AWS, Google Cloud, Azure, Cloudflare" /> |
+| **IoT & embedded** | <img src="https://img.shields.io/badge/ESP32--C3-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32-C3" /> <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-IDF" /> <img src="https://img.shields.io/badge/FreeRTOS-3A8F3A?style=for-the-badge" alt="FreeRTOS" /> <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" /> <img src="https://img.shields.io/badge/Mosquitto-3C5280?style=for-the-badge&logo=eclipsemosquitto&logoColor=white" alt="Mosquitto" /> <img src="https://img.shields.io/badge/AWS_IoT_Core-3F8624?style=for-the-badge" alt="AWS IoT Core" /> <img src="https://img.shields.io/badge/Bluetooth_LE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth LE" /> <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" /> |
 | **DevOps & infrastructure** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,jenkins,nginx,linux" alt="Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Nginx, Linux" /> |
 | **Databases & search** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,elasticsearch" alt="PostgreSQL, MySQL, SQLite, Redis, MongoDB, Elasticsearch" /> <img src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white" alt="Kibana" /> |
 | **Data & automation** | <img src="https://skillicons.dev/icons?i=selenium" alt="Selenium" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" /> |
